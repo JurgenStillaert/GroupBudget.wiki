@@ -1,1 +1,3 @@
-Welcome to the GroupBudget wiki!
+The big goal of this project to create a reference project for myself, to show other people how to work with DDD, CQRS, Event Sourcing, and many other concepts. It will not be a one solution fits all, but a guideline, with the proper base classes to set up a new project.
+
+I first came in contact with DDD (Domain Driven Design) when I was looking for a better architecture than the one was told to me to follow. The first thing triggered me was that the typical layered architecture, as many developers use, is a source of many problems. I will try to explain why, and the solution you probably already heard of is to find in Clean Architecture, Onion Architecture, or Hexagonal Architecture (ports and adapters).
