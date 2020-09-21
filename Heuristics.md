@@ -1,0 +1,1 @@
+- A booking is always made on a date. There is no hour involved. An account exists with a start and end date. The end date is always the last day of an account where bookings can be booked.
